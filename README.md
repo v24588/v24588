@@ -1,9 +1,17 @@
-# Santosh
+# Santosh (Sans) Yerramsetty
 
-Computer vision enthusiast. I build real-time detection and tracking systems for industrial environments - mostly cameras, counting, and tracking objects on production floors.
+**Director of Quality & CI Engineering at Productiv | Robotics, Automation & Computer Vision**
 
-Built part-time and mostly solo — a GPU, a camera, and whatever time was left around other work.
+I build computer vision that runs on real warehouse floors, not just in notebooks: real-time detection, counting and multi-camera tracking for 3PL and kitting operations.
 
-Stack: Python, YOLO, OpenCV, SAM
+### What I've shipped
+- Inbound dock pallet tracking: dock door to staging, with L x W x H and damage logging
+- Vision-guided robotic box labeling (UFactory arms)
+- Multi-camera object tracking across production lines
+- Edge monitoring on Raspberry Pi for conveyor uptime
 
-Most of the actual work is private (client stuff), so this is just the high-level gist. Happy to talk through it if you're curious.
+**Stack:** Python, YOLO, OpenCV, SAM 3, Roboflow, Raspberry Pi
+
+Most production code is private (client work). The pinned repos are sanitized demos.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/santosh08262019/)
