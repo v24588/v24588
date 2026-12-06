@@ -1,6 +1,6 @@
 # Santosh Yerramsetty
 
-**Robotics, Automation & Computer Vision**
+**Computer Vision, Robotics & Automation**
 
 I build computer vision that runs on real warehouse floors, not just in notebooks: real-time counting, label checks and pallet verification on live 3PL kitting lines.
 
