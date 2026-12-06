@@ -5,7 +5,7 @@
 I build computer vision that runs on real warehouse floors, not just in notebooks: real-time counting, label checks and pallet verification on live 3PL kitting lines.
 
 ### Live in production
-- **Ticker:** counts finished goods off the line, about 100,000 units a day, streamed live into our WMS against the expected KPI so supervisors catch a drifting line while there is still shift left
+- **Ticker:** counts finished goods off the line, about 100,000 units a day, streamed live into our WMS against the expected KPI to catch a drifting line while there is still shift left
 - **Box Scan:** reads what the box label claims and checks it against the job
 - **Last Look:** checks what is on the outbound pallet against the system before the trailer leaves. Match, it releases. Mismatch, it holds.
 - Multi-camera object tracking across production lines
@@ -22,13 +22,8 @@ I build computer vision that runs on real warehouse floors, not just in notebook
 - A general model gets you started in an afternoon. Your own floor data makes it reliable: every miss becomes a training example.
 - Start where a person could check the answer. A count, a label, a kit: right or wrong.
 
-### Floor Notes
-Field notes on quality, automation and vision from Productiv's warehouse floors.
-- Type "Carton." The Camera Finds Every One. (Nov 2026)
-- Next: Weekend Automation: A Conveyor for Drone Assembly
-
 **Stack:** Python, YOLO, OpenCV, SAM 3, Roboflow, Raspberry Pi
 
-Most production code is private (client work). The pinned repos are sanitized demos.
+Most production code is private. The pinned repos are sanitized demos.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/santosh08262019/)
